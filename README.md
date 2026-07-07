@@ -1,8 +1,8 @@
-# 📦 Inventory & Transaction Management Service
+#  Inventory & Transaction Management Service
 
 A robust NestJS backend for managing products and stock transactions with high data integrity.
 
-## 🚀 Quick Start (Full Docker)
+##  Quick Start (Full Docker)
 
 The easiest way to run the project is using Docker. This will start the API, the Database, and the Swagger UI automatically.
 
@@ -22,7 +22,7 @@ The easiest way to run the project is using Docker. This will start the API, the
 
 ---
 
-## 🧪 Testing Flow
+##  Testing Flow
 
 Use the **Swagger UI** (`/api`) to test these steps:
 
@@ -48,7 +48,7 @@ Use the **Swagger UI** (`/api`) to test these steps:
 
 ---
 
-## 🛡️ Key Technical Features
+##  Key Technical Features
 
 - **Concurrency Control**: Implements **Pessimistic Writing Locks** to prevent race conditions during high-volume stock adjustments.
 - **Data Atomicity**: Uses **Database Transactions** to ensure that stock updates and transaction logs are created as a single atomic unit.
@@ -56,6 +56,6 @@ Use the **Swagger UI** (`/api`) to test these steps:
 - **Flexible Lookups**: Intelligent identifier detection allows users to interact with products using either technical UUIDs or human-readable SKUs.
 - **Validation**: Strict schema enforcement using `class-validator` and DTOs.
 
-## 🚀 Created By Abenezer Tewodros 🚀
+##  Created By Abenezer Tewodros 
 
 Email: [abenezerted3@gmail.com]
